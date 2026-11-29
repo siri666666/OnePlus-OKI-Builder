@@ -2,12 +2,12 @@
 
 # OnePlus-OKI-Builder
 
-Build OnePlus / OPPO / realme OKI kernels online with GitHub Actions: official OnePlus kernel sources with SukiSU Ultra, SUSFS and KPM, packaged as AnyKernel3 zips. No local build environment needed.
+Build OnePlus / OPPO / realme OKI kernels online with GitHub Actions: official OnePlus kernel sources with SukiSU Nova, SUSFS and KPM, packaged as AnyKernel3 zips. No local build environment needed.
 
 ## Features
 
 - Sources pulled from OnePlus' official `kernel_manifest`
-- SukiSU Ultra + SUSFS, with KPM / KPN
+- SukiSU Nova + SUSFS, with KPM / KPN
 - Optional: BBG partition write protection, Unicode bypass fix
 - Auto-fixes a known source bug: on sm8650 Android 16 sources, a duplicate `test_task_ux` export makes the device bootloop
 - Upstream fixes for known 6.1 security bugs (CVE-2026-43284, 43499, 64560, 98260) are applied automatically and skipped if the source already has them, see [patches/security](patches/security)
@@ -39,7 +39,7 @@ Please report problems in this repository's [issues](../../issues) with the run 
 ## Credits
 
 - Build workflow modified from [Numbersf/Action-Build](https://github.com/Numbersf/Action-Build) by Numbersf, under its [LICENSE](LICENSE)
-- [SukiSU-Ultra](https://github.com/SukiSU-Ultra/SukiSU-Ultra), [susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu), [AnyKernel3](https://github.com/osm0sis/AnyKernel3), [Baseband-guard](https://github.com/vc-teahouse/Baseband-guard) and others
+- [SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova), [susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu), [AnyKernel3](https://github.com/osm0sis/AnyKernel3), [Baseband-guard](https://github.com/vc-teahouse/Baseband-guard) and others
 
 ## Disclaimer
 
